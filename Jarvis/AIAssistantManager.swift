@@ -25,7 +25,7 @@ class AIAssistantManager: NSObject, ObservableObject, AVSpeechSynthesizerDelegat
     private var isProcessingResponse = false // The "Gatekeeper" flag
     
     // MARK: - CONFIGURATION
-    private let apiKey = "AIzaSyBzhSNM0BZtT3okU5kpMpwfjZTxEAOUYXI"
+    private let apiKey = "PUT YOUR API KEY HERE"
     private let modelName = "gemini-2.5-flash"
     
     override init() {
